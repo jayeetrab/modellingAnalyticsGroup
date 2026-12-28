@@ -14,7 +14,7 @@ It treats the problem as a capacitated vehicle routing problem and solves it as 
 ## Run it
 
 ```bash
-pip install pulp
+pip install "pulp<3"
 python main.py
 ```
 
