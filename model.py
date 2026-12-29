@@ -41,8 +41,8 @@ def build_cvrp(
 
     for i in customers:
         model += (
-            pl.lpSum(f[(i, j)] for j in nodes if j != i) -
-            pl.lpSum(f[(j, i)] for j in nodes if j != i)
+            pl.lpSum(f[(j, i)] for j in nodes if j != i) -
+            pl.lpSum(f[(i, j)] for j in nodes if j != i)
             == demand[i]
         )
 
